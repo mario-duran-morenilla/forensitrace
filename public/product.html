@@ -9,7 +9,7 @@
 <body>
   <header>
     <nav>
-      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp"></a>  
+      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp" alt="Logo de ForensiTrace"></a>  
       <a href="../index.html">Home</a>
       <a href="product.html">Product</a>
       <a href="about.html">About</a>
@@ -20,8 +20,168 @@
       <a href="faq.html">FAQ &amp; Legal</a>
     </nav>
   </header>
+  <main>
+
+    <!--1 OVERVIEW-->
+    <section class="product-intro">
+      <h1>Our product</h1>
+      <p>
+        ForensiTrace empowers schools and small businesses to recover deleted files, preserve digital evidence, and investigate security incidents safely—without needing an in-house cybersecurity team.
+      </p>
+      <div class="product-innerlinks">
+        <a href="#pricing" class="btn btn-primary">View Plans</a>
+        <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+      </div>
+    </section>
+    <!--2 CORE FEATURES-->
+    <section id="features" class="product-features">
+      <div class="container">
+        <header class="section-header">
+          <h2>Core Features</h2>
+          <p>Built on real forensic science principles, simplified for everyday administrators.</p>
+        </header>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>1. Deleted File Recovery (File Carving)</h3>
+            <p>
+              Scans raw storage sectors to recover accidentally or maliciously deleted documents, spreadsheets, and media before they are permanently overwritten.
+            </p>
+            <p class="feature-detail"><strong>Supported formats:</strong> [COMPLETAR: Ej. DOCX, PDF, XLSX, JPG, MP4, ZIP...]</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>2. Order-of-Volatility Live Capture</h3>
+            <p>
+              Guides non-technical staff step-by-step to preserve volatile memory (RAM), active sessions, and temporary logs before shutting down an affected computer.
+            </p>
+            <p class="feature-detail"><strong>Compatibility:</strong> [COMPLETAR: Ej. Windows 10/11, macOS, Linux]</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>3. Cryptographic Integrity (SHA-256)</h3>
+            <p>
+              Automatically generates a unique SHA-256 digital fingerprint for every collected file and records an unalterable Chain of Custody log.
+            </p>
+            <p class="feature-detail"><strong>Compliance:</strong> [COMPLETAR: Ej. GDPR aligned &amp; ISO/IEC 27037 inspired]</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>4. Automated Timeline Reconstruction</h3>
+            <p>
+              Organizes file creation, modification, USB connection, and login events into a clear chronological timeline so you can see exactly what happened.
+            </p>
+            <p class="feature-detail"><strong>Analysis speed:</strong> [COMPLETAR: Ej. Average scan under 15 minutes]</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>5. Plain-English Executive Reports</h3>
+            <p>
+              Exports structured reports ready for school principals, company directors, cyber-insurance providers, or external legal experts.
+            </p>
+            <p class="feature-detail"><strong>Export formats:</strong> [COMPLETAR: Ej. PDF, CSV, JSON audit log]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--3 HOW IT WORKS-->
+    <section class="how-it-works">
+      <header>
+        <h2>How It Works</h2>
+      </header>
+      <div class="caine">
+        <h3>Caine</h3>
+        <p>
+          First, we need to understand how
+        </p>
+      </div>
+      <ol class="steps-list">
+        <li class="step-item">
+          <h3>Step 1: Isolate &amp; Prepare</h3>
+          <p>
+            Launch ForensiTrace from a clean USB drive or cloud agent. The assistant instructs you to disconnect the device from the network without powering it off.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>Step 2: Preserve &amp; Recover</h3>
+          <p>
+            The tool captures volatile system data first, creates a read-only disk image, and runs deep file carving to locate deleted files safely.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>Step 3: Reconstruct &amp; Verify</h3>
+          <p>
+            Metadata and system logs are correlated into a visual timeline while every artifact is sealed with a SHA-256 hash.
+          </p>
+        </li>
+        <li class="step-item">
+          <h3>Step 4: Export &amp; Act</h3>
+          <p>
+            Restore your recovered documents to a clean drive and download a timestamped report detailing the incident and Chain of Custody.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <!--4 USE CASES-->
+    <section class="use-cases">
+      <header>
+        <h2>Real-World Use Cases</h2>
+        <p>Let's see some examples of real-world cases where our help would be required</p>
+      </header>
+      <div class="use-cases-grid">
+        <article>
+          <h3>Education</h3>
+          <img src="../assets/images/product_teacher.webp" alt="">
+          <div>
+            <h4>Unauthorized Grade Modification</h4>
+            <p>
+              <strong>Scenario:</strong> A teacher notices that the marks he published for an exam have been changed and he isn't responsible
+            </p>
+            <p>
+              <strong>ForensiTrace Solution:</strong> Searches in the log register for the actions, time stamps and specific marks changed to find the guilty
+            </p>
+          </div>
+          <img src="../assets/images/product_professor2.webp" alt="">
+          <div>
+            <h4>Loss of documents</h4>
+            <p>
+              <strong>Scenario:</strong> A teacher that is not very good with computers deleted by error some important school documents and the school isn't able to finde them
+            </p>
+            <p>
+              <strong>ForensiTrace Solution:</strong> Using file carving the original documents are searched and recovered from the computer's memory
+            </p>
+          </div>
+        </article>
+        <article>
+          <h3>Small Business</h3>
+          <img src="../assets/images/smartAss.webp" alt="">
+          <div>
+            <h4>Ex-Employee's last trick</h4>
+            <p>
+              <strong>Scenario:</strong> Before leaving a small consultancy, an employee copies folders with confidential technology or customer data onto an external drive.
+            </p>
+            <p>
+              <strong>ForensiTrace Solution:</strong> We generate a hash-verified activity timeline valid for insurance or legal counsel that shows the activity of the employee so the company can sue him.
+            </p>
+          </div>
+          <img src="../assets/images/hacker.webp" alt="">
+          <div>
+            <h4>Ciberattack!!!</h4>
+            <p>
+              <strong>Scenario:</strong> The company has suffered an attack from a pissed customer that wanted to mess up the infraestructure
+            </p>
+            <p>
+              <strong>ForensiTrace Solution:</strong> Searches for the timeline of events and restores the state previous to the attack 
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
   <footer>
-    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp"></a></p>
+    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp" alt="Logo Github"></a></p>
   </footer>
 </body>
 </html>
