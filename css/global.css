@@ -1,0 +1,25 @@
+nav {
+    height: 3rem;
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    display: flex;
+    gap: 1rem;
+}
+nav a{
+    display: flex;
+    justify-content: end;
+}
+nav .logoForensiTrace{
+    display: flex;
+    justify-content: start;
+    margin-right: auto;     
+}
+nav img {
+    height: 1.2rem;             
+    width: 1.2rem;
+}
+footer img{
+    width: 1.2rem;
+    height: 1.2rem;
+    object-fit: contain;
+}
