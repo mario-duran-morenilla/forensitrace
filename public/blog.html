@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[FULL NAME] | ForensiTrace</title>
+  <title>Blog | ForensiTrace</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/blog.css">
 </head>
 <body>
   <header>
     <nav>
-      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp"></a>  
+      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp" alt="ForensiTrace logo"></a>
       <a href="../index.html">Home</a>
       <a href="product.html">Product</a>
       <a href="about.html">About</a>
@@ -20,8 +21,133 @@
       <a href="faq.html">FAQ &amp; Legal</a>
     </nav>
   </header>
+
+  <main class="blog-page">
+    <section class="blog-intro" id="top-of-blog">
+      <h1>ForensiTrace Blog</h1>
+      <p>News about our product, practical guides and insights on digital forensics for small organisations.</p>
+    </section>
+
+    <!-- List of posts: each card links to the full post further down the page -->
+    <section class="blog-list" aria-label="Latest posts">
+      <a class="post-card" href="#beta-launch">
+        <p class="post-meta"><span class="post-tag tag-milestone">Milestone</span> 28 December 2026</p>
+        <h2>ForensiTrace opens its beta programme</h2>
+        <p>Our guided investigation platform is ready for its first small businesses and schools.</p>
+      </a>
+
+      <a class="post-card" href="#case-study">
+        <p class="post-meta"><span class="post-tag tag-case">Case study</span> 15 December 2026</p>
+        <h2>How a small accounting office traced a ransomware attack</h2>
+        <p>From "our files are encrypted" to a clear report in one afternoon.</p>
+      </a>
+
+      <a class="post-card" href="#hashes">
+        <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 2 December 2026</p>
+        <h2>Chain of custody: why every file needs a hash</h2>
+        <p>What SHA-256 is and why it makes digital evidence trustworthy.</p>
+      </a>
+
+      <a class="post-card" href="#warning-signs">
+        <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 20 November 2026</p>
+        <h2>Five signs your organisation may have been breached</h2>
+        <p>Simple warning signs anyone can spot, no security team needed.</p>
+      </a>
+    </section>
+
+    <!-- Full posts -->
+    <article id="beta-launch" class="post">
+      <p class="post-meta"><span class="post-tag tag-milestone">Milestone</span> 28 December 2026</p>
+      <h2>ForensiTrace opens its beta programme</h2>
+      <p>
+        After weeks of design and development, ForensiTrace is opening its beta programme.
+        Our goal is simple: when something suspicious happens, a small business or a school
+        should be able to find out what happened without hiring a full cybersecurity department.
+      </p>
+      <p>The beta includes the four core capabilities of the platform:</p>
+      <ul>
+        <li><strong>Guided collection:</strong> step-by-step instructions to gather the right files and system logs.</li>
+        <li><strong>Timeline analysis:</strong> events from different sources ordered in one chronological view.</li>
+        <li><strong>Verifiable integrity:</strong> a SHA-256 hash for every collected file.</li>
+        <li><strong>Actionable reports:</strong> clear summaries ready to share with management, insurers or lawyers.</li>
+      </ul>
+      <p>
+        Organisations interested in joining the beta can <a href="contact.html">request a demo</a>.
+      </p>
+      <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
+    </article>
+
+    <article id="case-study" class="post">
+      <p class="post-meta"><span class="post-tag tag-case">Case study</span> 15 December 2026</p>
+      <h2>How a small accounting office traced a ransomware attack</h2>
+      <p class="post-note">This is an illustrative scenario that shows how the platform is used.</p>
+      <p>
+        On a Monday morning, the staff of a twelve-person accounting office found that the files
+        on their shared drive could not be opened and a ransom note had appeared on every desktop.
+        They had no IT department, only an external technician who came once a month.
+      </p>
+      <p>
+        Following the guided collection in ForensiTrace, the office manager exported the Windows
+        event logs, the firewall logs and the list of recently modified files. Each file was hashed
+        as it was collected, so the evidence could not be questioned later.
+      </p>
+      <p>
+        The timeline view showed the full story in a few minutes: a phishing email opened on Friday
+        afternoon, a remote access login from an unknown address on Saturday night, and the start of
+        the encryption on Sunday. The report was sent to their insurer and to the police the same day,
+        and the office restored its files from a backup that the attacker had not reached.
+      </p>
+      <p>
+        <strong>Lesson:</strong> knowing <em>how</em> the attacker got in is what allows you to close the door
+        before restoring your data.
+      </p>
+      <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
+    </article>
+
+    <article id="hashes" class="post">
+      <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 2 December 2026</p>
+      <h2>Chain of custody: why every file needs a hash</h2>
+      <p>
+        In a forensic investigation it is not enough to find the evidence. You also need to prove that
+        nobody changed it after it was collected. This record of who handled the evidence, when, and how
+        is called the <strong>chain of custody</strong>.
+      </p>
+      <p>
+        A cryptographic hash such as <strong>SHA-256</strong> is a fixed-length "fingerprint" calculated from
+        the contents of a file. If even a single character in the file changes, the hash becomes completely
+        different. By calculating the hash at collection time and again before presenting the evidence,
+        anyone can check that the file is exactly the same.
+      </p>
+      <p>
+        ForensiTrace calculates and stores this hash automatically for every file it collects, and includes
+        it in the final report, so small organisations get the same level of integrity that professional
+        investigators use.
+      </p>
+      <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
+    </article>
+
+    <article id="warning-signs" class="post">
+      <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 20 November 2026</p>
+      <h2>Five signs your organisation may have been breached</h2>
+      <p>Many attacks go unnoticed for weeks. These are some signs that something may be wrong:</p>
+      <ol>
+        <li>Accounts that log in at unusual hours or from unknown locations.</li>
+        <li>Files that were modified, renamed or deleted without anyone remembering doing it.</li>
+        <li>Computers that suddenly become slow or show unknown programs running.</li>
+        <li>Colleagues or clients receiving emails that you never sent.</li>
+        <li>Security software that has been disabled without explanation.</li>
+      </ol>
+      <p>
+        If you notice any of these, avoid turning the affected computer off or deleting files, because
+        that can destroy evidence. Collecting the information first is the safest way to understand
+        what happened.
+      </p>
+      <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
+    </article>
+  </main>
+
   <footer>
-    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp"></a></p>
+    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp" alt="GitHub"></a></p>
   </footer>
 </body>
 </html>
