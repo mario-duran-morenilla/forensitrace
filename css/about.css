@@ -1,0 +1,82 @@
+/* Styles for the about page */
+
+.about-page {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    line-height: 1.6;
+}
+
+.about-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 2.5rem;
+}
+
+/* Mission and vision side by side, stacked on small screens */
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.about-card {
+    padding: 1.5rem;
+    border-left: 5px solid #1f3a5f;
+    border-radius: 8px;
+    background: #f2f5f9;
+}
+
+.about-card h2 {
+    margin-top: 0;
+    color: #1f3a5f;
+}
+
+.about-story,
+.about-values,
+.about-structure {
+    margin-bottom: 2.5rem;
+}
+
+/* List of members with their role on the right */
+.about-members {
+    list-style: none;
+    padding: 0;
+}
+
+.about-members li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid #d0d7e2;
+}
+
+.about-members span {
+    font-weight: bold;
+    color: #1f3a5f;
+}
+
+.about-cta {
+    text-align: center;
+}
+
+.about-button {
+    display: inline-block;
+    margin: 0.4rem;
+    padding: 0.7rem 1.5rem;
+    border: 2px solid #1f3a5f;
+    border-radius: 6px;
+    background: #1f3a5f;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.about-button-light {
+    background: #ffffff;
+    color: #1f3a5f;
+}
+
+.about-button:hover {
+    opacity: 0.85;
+}
