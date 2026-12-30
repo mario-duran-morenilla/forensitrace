@@ -20,8 +20,71 @@
       <a href="faq.html">FAQ &amp; Legal</a>
     </nav>
   </header>
+  <main>
+        <section id="seccionFormulario">
+            <h2>Contact form</h2>
+            <form action="https://postman-echo.com/post" method="post" novalidate>
+                <div>
+                    <label for="nombre">Name</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="John" required>
+                    <span class="mensajeError">Fill the name</span>
+                </div>
+                <div>
+                    <label for="apellidos">Surnames</label>
+                    <input type="text" id="apellidos" name="apellidos" placeholder="Smith Nicholson" required>
+                    <span class="mensajeError">Fill surnames</span>
+                </div>
+                <div>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="jsmith@gmail.com" required>
+                    <span class="mensajeError">Fill email address</span>
+                </div>
+                <fieldset>
+                    <legend>Physical Address</legend>
+                    <div>
+                        <label for="calle">Street</label>
+                        <input type="text" id="calle" name="calle" placeholder="Calle Caballero de la triste Figura" required>
+                        <span class="mensajeError">Fill your street</span>
+                    </div>
+                    
+                    <div>
+                        <label for="postal">Postal Code</label>
+                        <input type="text" id="postal" name="postal" placeholder="28033" required>
+                        <span class="mensajeError">Fill the postal code</span>
+                    </div>
+                    <div>
+                        <label for="localidad">City</label>
+                        <input type="text" id="localidad" name="localidad" placeholder="Madrid" required>
+                        <span class="mensajeError">Fill the city</span>
+                    </div>
+                </fieldset>
+                <div>
+                    <label for="telefono">Phone number</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+34 612 345 678" required>
+                    <span class="mensajeError">Fill phone number</span>
+                </div>
+                <div>
+                    <label for="motivo">Type of customer [optional]</label>
+                    <select id="motivo" name="motivo">
+                        <!-- La primera se pone vacía para que el navegador no ponga por defecto una-->
+                        <option value=""></option>       
+                        <option value="business">Business</option>
+                        <option value="school">School/University</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="submit" id="enviar">Send Form</button>
+                </div>
+                <div>
+                    <button type="reset" id="resetear">Reset Form</button>
+                </div>
+            </form>
+        </section>
+  </main>
   <footer>
     <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp"></a></p>
   </footer>
+  <script src="../js/contact.js"></script>
 </body>
 </html>
