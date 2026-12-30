@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[FULL NAME] | ForensiTrace</title>
+  <title>FAQ &amp; Legal | ForensiTrace</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/faq.css">
 </head>
 <body>
   <header>
     <nav>
-      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp"></a>  
+      <a href="../index.html" class="logoForensiTrace"><img src="../assets/images/ForensiTrace_logo.webp" alt="ForensiTrace logo"></a>
       <a href="../index.html">Home</a>
       <a href="product.html">Product</a>
       <a href="about.html">About</a>
@@ -20,8 +21,209 @@
       <a href="faq.html">FAQ &amp; Legal</a>
     </nav>
   </header>
+
+  <main class="faq-page">
+    <section class="faq-intro">
+      <h1>FAQ &amp; Legal</h1>
+      <p>Answers to the most common questions about ForensiTrace, followed by our terms of use and privacy policy.</p>
+      <p class="faq-jump">
+        <a href="#faq">Frequently asked questions</a> |
+        <a href="#terms">Terms of use</a> |
+        <a href="#privacy">Privacy policy</a>
+      </p>
+    </section>
+
+    <!-- Each question uses <details> and <summary>, so it opens and closes without JavaScript -->
+    <section id="faq" class="faq-list">
+      <h2>Frequently asked questions</h2>
+
+      <h3 class="faq-group">About the product</h3>
+
+      <details>
+        <summary>What is ForensiTrace?</summary>
+        <p>
+          ForensiTrace is a guided digital forensics platform for small businesses and schools.
+          It helps you collect evidence, rebuild a timeline of what happened and produce a clear
+          report after a security incident, without needing a cybersecurity department.
+        </p>
+      </details>
+
+      <details>
+        <summary>Do I need technical knowledge to use it?</summary>
+        <p>
+          No. The platform guides you step by step and explains every action in simple language.
+          Basic computer skills, like installing a program or finding a folder, are enough.
+        </p>
+      </details>
+
+      <details>
+        <summary>Which systems and sources does it support?</summary>
+        <p>
+          ForensiTrace can collect information from Windows, macOS and Linux computers, including
+          system logs, recently modified files and firewall logs. All the events are combined in a
+          single timeline.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can ForensiTrace recover deleted files?</summary>
+        <p>
+          In many cases, yes. If a deleted file has not been overwritten yet, the platform can help
+          you locate and recover it. This is why we recommend not using the affected computer more
+          than necessary after an incident.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is the evidence valid for insurers or the police?</summary>
+        <p>
+          Every collected file gets a SHA-256 hash, and the report records when and how each piece
+          of evidence was collected. This supports the chain of custody. However, ForensiTrace is
+          a support tool and does not replace an official forensic expert when a court case requires one.
+        </p>
+      </details>
+
+      <h3 class="faq-group">Plans, demo and support</h3>
+
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>
+          We offer different plans depending on the size of your organisation. You can find all the
+          details on our <a href="product.html">product page</a>.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I try it before buying?</summary>
+        <p>
+          Yes. You can <a href="contact.html">request a free demo</a> and our team will show you how the
+          platform works with an example case.
+        </p>
+      </details>
+
+      <details>
+        <summary>What happens if I need help during an incident?</summary>
+        <p>
+          You can contact us through our <a href="contact.html">contact page</a>. We will help you use the
+          platform and, if the case needs it, we can put you in touch with specialists.
+        </p>
+      </details>
+
+      <h3 class="faq-group">Security and data</h3>
+
+      <details>
+        <summary>Where is my data stored?</summary>
+        <p>
+          Evidence is processed in encrypted storage located in the European Union. Only authorised people
+          in your organisation can access your cases.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I delete my data?</summary>
+        <p>
+          Yes. You can delete a case and all its evidence at any time, or ask us to delete your account.
+          See our <a href="#privacy">privacy policy</a> for more details.
+        </p>
+      </details>
+    </section>
+
+    <section id="terms" class="legal">
+      <h2>Terms of use</h2>
+      <p class="legal-updated">Last updated: 28 December 2026</p>
+
+      <h3>1. About these terms</h3>
+      <p>
+        These terms apply to the use of the ForensiTrace website and platform. By using them, you accept
+        these terms. If you do not agree, please do not use our services.
+      </p>
+
+      <h3>2. Use of the service</h3>
+      <p>You agree to use ForensiTrace only for lawful purposes. In particular, you must:</p>
+      <ul>
+        <li>Only analyse devices and accounts that belong to your organisation or that you are authorised to examine.</li>
+        <li>Respect the privacy rights of employees, students and any other people whose data appears in an investigation.</li>
+        <li>Not use the platform to access systems without permission or to harm other people.</li>
+      </ul>
+
+      <h3>3. Accounts</h3>
+      <p>
+        You are responsible for keeping your login details secure and for all activity in your account.
+        Tell us immediately if you think someone else has accessed it.
+      </p>
+
+      <h3>4. Intellectual property</h3>
+      <p>
+        The ForensiTrace name, logo, website and software belong to ForensiTrace. The evidence and reports
+        you create belong to you.
+      </p>
+
+      <h3>5. Limitation of liability</h3>
+      <p>
+        ForensiTrace helps you understand security incidents, but we cannot guarantee that every incident
+        can be fully explained or that all deleted data can be recovered. The platform does not replace
+        legal advice or an official forensic expert.
+      </p>
+
+      <h3>6. Changes to these terms</h3>
+      <p>
+        We may update these terms. When we do, we will change the date at the top of this section and,
+        if the changes are important, inform registered users.
+      </p>
+    </section>
+
+    <section id="privacy" class="legal">
+      <h2>Privacy policy</h2>
+      <p class="legal-updated">Last updated: 28 December 2026</p>
+
+      <h3>1. Who is responsible for your data</h3>
+      <p>
+        ForensiTrace is responsible for the personal data collected through this website. We process it
+        according to the EU General Data Protection Regulation (GDPR) and the Spanish data protection law
+        (LOPDGDD).
+      </p>
+
+      <h3>2. What data we collect</h3>
+      <ul>
+        <li><strong>Contact form:</strong> your name, email, organisation and message.</li>
+        <li><strong>Platform users:</strong> account details and the evidence you upload to your cases.</li>
+      </ul>
+      <p>
+        This website does not use tracking or advertising cookies. The contact form on this site is a
+        demonstration and does not send or store your data.
+      </p>
+
+      <h3>3. Why we use it</h3>
+      <ul>
+        <li>To answer your questions and demo requests.</li>
+        <li>To provide the platform and keep your cases secure.</li>
+        <li>To meet our legal obligations.</li>
+      </ul>
+
+      <h3>4. How long we keep it</h3>
+      <p>
+        Contact requests are kept for up to one year. Case evidence is kept while your account is active,
+        or until you delete it.
+      </p>
+
+      <h3>5. Who we share it with</h3>
+      <p>
+        We do not sell your data. We only share it with service providers that help us run the platform,
+        always inside the European Union and under a data processing agreement, or with authorities when
+        the law requires it.
+      </p>
+
+      <h3>6. Your rights</h3>
+      <p>
+        You can ask to access, correct or delete your data, to limit or object to its use, and to receive
+        it in a portable format. To use these rights, write to us through our <a href="contact.html">contact page</a>.
+        You can also file a complaint with the Spanish Data Protection Agency (AEPD).
+      </p>
+    </section>
+  </main>
+
   <footer>
-    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp"></a></p>
+    <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp" alt="GitHub"></a></p>
   </footer>
 </body>
 </html>
