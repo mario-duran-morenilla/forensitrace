@@ -29,26 +29,33 @@
     </section>
 
     <!-- List of posts: each card links to the full post further down the page -->
+    <div class="blog-filters">
+      <button type="button" class="filtro" data-tema="all">All</button>
+      <button type="button" class="filtro" data-tema="milestone">Milestone</button>
+      <button type="button" class="filtro" data-tema="case">Case study</button>
+      <button type="button" class="filtro" data-tema="insight">Insight</button>
+    </div>
+
     <section class="blog-list" aria-label="Latest posts">
-      <a class="post-card" href="#beta-launch">
+      <a class="post-card" href="#beta-launch" data-tema="milestone">
         <p class="post-meta"><span class="post-tag tag-milestone">Milestone</span> 28 December 2026</p>
         <h2>ForensiTrace opens its beta programme</h2>
         <p>Our guided investigation platform is ready for its first small businesses and schools.</p>
       </a>
 
-      <a class="post-card" href="#case-study">
+      <a class="post-card" href="#case-study" data-tema="case">
         <p class="post-meta"><span class="post-tag tag-case">Case study</span> 15 December 2026</p>
         <h2>How a small accounting office traced a ransomware attack</h2>
         <p>From "our files are encrypted" to a clear report in one afternoon.</p>
       </a>
 
-      <a class="post-card" href="#hashes">
+      <a class="post-card" href="#hashes" data-tema="insight">
         <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 2 December 2026</p>
         <h2>Chain of custody: why every file needs a hash</h2>
         <p>What SHA-256 is and why it makes digital evidence trustworthy.</p>
       </a>
 
-      <a class="post-card" href="#warning-signs">
+      <a class="post-card" href="#warning-signs" data-tema="insight">
         <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 20 November 2026</p>
         <h2>Five signs your organisation may have been breached</h2>
         <p>Simple warning signs anyone can spot, no security team needed.</p>
@@ -56,7 +63,7 @@
     </section>
 
     <!-- Full posts -->
-    <article id="beta-launch" class="post">
+    <article id="beta-launch" class="post" data-tema="milestone">
       <p class="post-meta"><span class="post-tag tag-milestone">Milestone</span> 28 December 2026</p>
       <h2>ForensiTrace opens its beta programme</h2>
       <p>
@@ -77,7 +84,7 @@
       <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
     </article>
 
-    <article id="case-study" class="post">
+    <article id="case-study" class="post" data-tema="case">
       <p class="post-meta"><span class="post-tag tag-case">Case study</span> 15 December 2026</p>
       <h2>How a small accounting office traced a ransomware attack</h2>
       <p class="post-note">This is an illustrative scenario that shows how the platform is used.</p>
@@ -104,7 +111,7 @@
       <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
     </article>
 
-    <article id="hashes" class="post">
+    <article id="hashes" class="post" data-tema="insight">
       <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 2 December 2026</p>
       <h2>Chain of custody: why every file needs a hash</h2>
       <p>
@@ -126,7 +133,7 @@
       <a class="back-to-top" href="#top-of-blog">Back to all posts</a>
     </article>
 
-    <article id="warning-signs" class="post">
+    <article id="warning-signs" class="post" data-tema="insight">
       <p class="post-meta"><span class="post-tag tag-insight">Insight</span> 20 November 2026</p>
       <h2>Five signs your organisation may have been breached</h2>
       <p>Many attacks go unnoticed for weeks. These are some signs that something may be wrong:</p>
@@ -149,5 +156,6 @@
   <footer>
     <p>&copy; 2026 ForensiTrace Team. All rights reserved | <a href="faq.html">Privacy Policy</a> | <a href="https://github.com/mario-duran-morenilla/forensitrace"><img src="../assets/images/Github_logo.webp" alt="GitHub"></a></p>
   </footer>
+  <script src="../js/blog.js"></script>
 </body>
 </html>
