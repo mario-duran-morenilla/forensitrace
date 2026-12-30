@@ -1,0 +1,13 @@
+/* On large screens the menu is always visible and the button is hidden */
+#boton-menu { display: none; }
+
+/* On small screens the button opens and closes the menu */
+@media (max-width: 768px) {
+  #boton-menu { display: block; }
+  #menu { display: none; }
+  #menu.abierto {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+}
