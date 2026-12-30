@@ -26,97 +26,85 @@
     <section class="product-intro">
       <h1>Our product</h1>
       <p>
-        ForensiTrace empowers schools and small businesses to recover deleted files, preserve digital evidence, and investigate security incidents safely—without needing an in-house cybersecurity team.
+        ForensiTrace is a consulting service we offer to schools and small businesses to recover deleted files,
+         preserve digital evidence, and investigate security incidents safely so they don't need to run their own cibersecurity teams.
       </p>
-      <div class="product-innerlinks">
-        <a href="#pricing" class="btn btn-primary">View Plans</a>
-        <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
-      </div>
     </section>
     <!--2 CORE FEATURES-->
-    <section id="features" class="product-features">
-      <div class="container">
-        <header class="section-header">
-          <h2>Core Features</h2>
-          <p>Built on real forensic science principles, simplified for everyday administrators.</p>
-        </header>
-
-        <div class="features-grid">
-          <article class="feature-card">
-            <h3>1. Deleted File Recovery (File Carving)</h3>
-            <p>
-              Scans raw storage sectors to recover accidentally or maliciously deleted documents, spreadsheets, and media before they are permanently overwritten.
-            </p>
-            <p class="feature-detail"><strong>Supported formats:</strong> [COMPLETAR: Ej. DOCX, PDF, XLSX, JPG, MP4, ZIP...]</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>2. Order-of-Volatility Live Capture</h3>
-            <p>
-              Guides non-technical staff step-by-step to preserve volatile memory (RAM), active sessions, and temporary logs before shutting down an affected computer.
-            </p>
-            <p class="feature-detail"><strong>Compatibility:</strong> [COMPLETAR: Ej. Windows 10/11, macOS, Linux]</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>3. Cryptographic Integrity (SHA-256)</h3>
-            <p>
-              Automatically generates a unique SHA-256 digital fingerprint for every collected file and records an unalterable Chain of Custody log.
-            </p>
-            <p class="feature-detail"><strong>Compliance:</strong> [COMPLETAR: Ej. GDPR aligned &amp; ISO/IEC 27037 inspired]</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>4. Automated Timeline Reconstruction</h3>
-            <p>
-              Organizes file creation, modification, USB connection, and login events into a clear chronological timeline so you can see exactly what happened.
-            </p>
-            <p class="feature-detail"><strong>Analysis speed:</strong> [COMPLETAR: Ej. Average scan under 15 minutes]</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>5. Plain-English Executive Reports</h3>
-            <p>
-              Exports structured reports ready for school principals, company directors, cyber-insurance providers, or external legal experts.
-            </p>
-            <p class="feature-detail"><strong>Export formats:</strong> [COMPLETAR: Ej. PDF, CSV, JSON audit log]</p>
-          </article>
-        </div>
+    <section class="product-features">
+      <header>
+        <h2>Core Features</h2>
+        <p>Forensic science features simplified for you</p>
+      </header>
+      <div class="features-grid">
+        <article>
+          <h3>Cryptographic Integrity (SHA-256)</h3>
+          <p>
+            We generate a unique SHA-256 digital fingerprint for the files and data colected so that we can ensure the customer that nothing has been altered and it is legally admisible
+          </p>
+          <img src="../assets/images/hash.webp" alt="Photo explaining Cryptographic hash">
+        </article>
+        <article>
+          <h3>Deleted File Recovery (File Carving)</h3>
+          <p>
+            We scan raw bytes in storage sectors of a drive or disk image to recover and reconstruct files without relying on file system metadata, that doesn't show deleted files.
+          </p>
+          <img src="../assets/images/file_carving.webp" alt="Photo explaining file carving">
+        </article>
+        <article>
+          <h3>Timeline Reconstruction</h3>
+          <p>
+            We organize file creation, modification, USB connection, and login events into a clear chronological timeline so we can understand what happened.
+          </p>
+          <img src="../assets/images/timeline.webp" alt="Photo concept of Timeline Reconstruction">
+        </article>
       </div>
     </section>
 
-    <!--3 HOW IT WORKS-->
-    <section class="how-it-works">
+    <!--3 HOW WE WORK-->
+    <section class="how-we-work">
       <header>
-        <h2>How It Works</h2>
+        <h2>How We Work</h2>
       </header>
       <div class="caine">
         <h3>Caine</h3>
         <p>
-          First, we need to understand how
+          Before explaining how our service works we are going to present the main tool we use to get our work done: <strong>Caine</strong>.
         </p>
+        <p>
+          Caine is a Linux distribution with a lot of forensic tools that can be installed in a usb and doesn't change de computers local files when working. We use it because it's open source and easy to learn. If you want to know more about Caine, check this video.
+        </p>
+        <a href="https://www.youtube.com/watch?v=ru7nut5PWMQ"><img src="../assets/images/caine.webp" alt="Link to a video of Caine"></a>
       </div>
-      <ol class="steps-list">
-        <li class="step-item">
-          <h3>Step 1: Isolate &amp; Prepare</h3>
+      <ol class="product-worklist">
+        <li>
+          <h3>Step 1: Contact us and tell us the problem</h3>
           <p>
-            Launch ForensiTrace from a clean USB drive or cloud agent. The assistant instructs you to disconnect the device from the network without powering it off.
+            The customer contacts us and tells us the problem. We tell them the legal aspects and plans and after an agreement we instruct him to disconnect the device from the network without powering it off.
+          </p>
+          <a href="contact.html"><img src="../assets/images/contact_icon.webp"></a>
+        </li>
+        <li>
+          <h3>Step 2: Arrival</h3>
+          <p>
+            Our team will arrive to the customer's location and launch Caine from a clean USB drive in the device specified by the customer. A hash is created of the original unaltered device data
+          </p>
+          <img src="../assets/images/arrival_icon.webp">
+        </li>
+        <li>
+          <h3>Step 3: Preserve and Recover</h3>
+          <p>
+            We capture volatile system data first, create two read-only disk images and verify they are perfect clones by comparing their hashes with the original. THen we run deep file carving to locate deleted files safely.
           </p>
         </li>
-        <li class="step-item">
-          <h3>Step 2: Preserve &amp; Recover</h3>
+        <li>
+          <h3>Step 4: Reconstruct</h3>
           <p>
-            The tool captures volatile system data first, creates a read-only disk image, and runs deep file carving to locate deleted files safely.
+            Metadata and system logs are correlated into a visual timeline.
           </p>
         </li>
-        <li class="step-item">
-          <h3>Step 3: Reconstruct &amp; Verify</h3>
-          <p>
-            Metadata and system logs are correlated into a visual timeline while every artifact is sealed with a SHA-256 hash.
-          </p>
-        </li>
-        <li class="step-item">
-          <h3>Step 4: Export &amp; Act</h3>
+        <li>
+          <h3>Step 5: Restore and Report</h3>
           <p>
             Restore your recovered documents to a clean drive and download a timestamped report detailing the incident and Chain of Custody.
           </p>
@@ -133,49 +121,75 @@
       <div class="use-cases-grid">
         <article>
           <h3>Education</h3>
-          <img src="../assets/images/product_teacher.webp" alt="">
           <div>
+            <img src="../assets/images/product_teacher.webp" alt="">            
             <h4>Unauthorized Grade Modification</h4>
             <p>
               <strong>Scenario:</strong> A teacher notices that the marks he published for an exam have been changed and he isn't responsible
             </p>
             <p>
-              <strong>ForensiTrace Solution:</strong> Searches in the log register for the actions, time stamps and specific marks changed to find the guilty
+              <strong>Solution:</strong> We search in the log register for the actions, time stamps and specific marks changed to find the guilty.
             </p>
           </div>
-          <img src="../assets/images/product_professor2.webp" alt="">
           <div>
+            <img src="../assets/images/product_professor2.webp" alt="">
             <h4>Loss of documents</h4>
             <p>
               <strong>Scenario:</strong> A teacher that is not very good with computers deleted by error some important school documents and the school isn't able to finde them
             </p>
             <p>
-              <strong>ForensiTrace Solution:</strong> Using file carving the original documents are searched and recovered from the computer's memory
+              <strong>Solution:</strong> Using file carving we search the original documents and recover them from the computer's memory
             </p>
           </div>
         </article>
         <article>
           <h3>Small Business</h3>
-          <img src="../assets/images/smartAss.webp" alt="">
           <div>
+            <img src="../assets/images/smartAss.webp" alt="">
             <h4>Ex-Employee's last trick</h4>
             <p>
               <strong>Scenario:</strong> Before leaving a small consultancy, an employee copies folders with confidential technology or customer data onto an external drive.
             </p>
             <p>
-              <strong>ForensiTrace Solution:</strong> We generate a hash-verified activity timeline valid for insurance or legal counsel that shows the activity of the employee so the company can sue him.
+              <strong>Solution:</strong> We generate a hash-verified activity timeline valid for insurance or legal counsel that shows the activity of the employee so the company can sue him.
             </p>
           </div>
-          <img src="../assets/images/hacker.webp" alt="">
           <div>
+            <img src="../assets/images/hacker.webp" alt="">
             <h4>Ciberattack!!!</h4>
             <p>
               <strong>Scenario:</strong> The company has suffered an attack from a pissed customer that wanted to mess up the infraestructure
             </p>
             <p>
-              <strong>ForensiTrace Solution:</strong> Searches for the timeline of events and restores the state previous to the attack 
+              <strong>Solution:</strong> We search for the timeline of events and restore the state previous to the attack so they company's work isn't interrupted. 
             </p>
           </div>
+        </article>
+      </div>
+    </section>
+    <!--5 PRICING AND PLANS-->
+    <section class="pricing">
+      <header>
+        <h2>Pricing and Plans</h2>
+        <p>Every case is different. We don't offer plans, instead, we give orientative prices depending on the services you need</p>
+      </header>
+      <div class="pricing-grid">
+        <article>
+          <h3>Initial payment: <strong>50 $</strong></h3>
+          <p>Contacting us is free, but for our employees to travel to you location and start the investigation you will have to do an initial payment of 50 euros.</p>
+        </article>
+        <article>
+          <h3>Work payments</h3>
+          <p>Depending of the necesities your case needs or that you request, we offer a list of ranges of price for the services we provide. They dependend of the extension of your problem, so the final price is given after we have done our job</p>
+          <ul>
+            <li>File carving: <strong>First 100 gb free, 5 $/100 gb after that</strong></li>
+            <li>Recovering files: <strong>5 $ + 1 per file</strong></li>
+            <li>Restoring device previous state: <strong>50 $</strong></li>
+            <li>Reconstructing Timeline of events: <strong>50-500 $</strong></li>
+            <li>Building normal report: <strong>25 $</strong></li>
+            <li>Building legal admissible report: <strong>75 $</strong></li>
+          </ul>
+          <a href="public/contact.html"><h3>Contact us now!</h3> <img src="../assets/images/contact_icon.webp"></a>
         </article>
       </div>
     </section>
