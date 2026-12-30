@@ -1,0 +1,107 @@
+/* Styles for the team page (organisational chart and roles table) */
+
+.team-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.team-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Organisational chart: CEO on top, the rest of the C-level below */
+.org-chart {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.org-level {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: relative;
+}
+
+/* Vertical line going down from the CEO */
+.org-top {
+    padding-bottom: 2rem;
+}
+
+.org-top::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    height: 2rem;
+    background: #1f3a5f;
+}
+
+/* Horizontal line joining the members below the CEO */
+.org-bottom {
+    border-top: 2px solid #1f3a5f;
+    padding-top: 1.5rem;
+}
+
+.org-card {
+    display: block;
+    width: 190px;
+    padding: 1rem;
+    border: 1px solid #d0d7e2;
+    border-radius: 10px;
+    background: #ffffff;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.org-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.org-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.org-card h3 {
+    font-size: 1rem;
+    margin: 0.6rem 0 0.3rem;
+}
+
+.org-role {
+    margin: 0;
+    font-weight: bold;
+    color: #1f3a5f;
+}
+
+/* Roles table */
+.team-roles table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.team-roles th,
+.team-roles td {
+    border: 1px solid #d0d7e2;
+    padding: 0.7rem;
+    text-align: left;
+}
+
+.team-roles th {
+    background: #1f3a5f;
+    color: #ffffff;
+}
+
+/* On small screens the cards stack in one column */
+@media (max-width: 600px) {
+    .org-card {
+        width: 100%;
+    }
+}

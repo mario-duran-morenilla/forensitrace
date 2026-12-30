@@ -1,0 +1,69 @@
+/* Styles for the FAQ and legal page */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.faq-page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    line-height: 1.6;
+}
+
+.faq-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.faq-jump a {
+    font-weight: bold;
+}
+
+.faq-group {
+    margin: 1.8rem 0 0.6rem;
+    color: #1f3a5f;
+}
+
+/* Accordion: each question is a <details> box */
+.faq-list details {
+    margin-bottom: 0.6rem;
+    border: 1px solid #d0d7e2;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.faq-list summary {
+    padding: 0.9rem 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-list summary:hover {
+    background: #f2f5f9;
+}
+
+.faq-list details[open] summary {
+    border-bottom: 1px solid #d0d7e2;
+}
+
+.faq-list details p {
+    margin: 0;
+    padding: 0.9rem 1rem;
+}
+
+/* Terms of use and privacy policy */
+.legal {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid #1f3a5f;
+}
+
+.legal h3 {
+    margin-bottom: 0.3rem;
+}
+
+.legal-updated {
+    font-size: 0.9rem;
+    color: #666666;
+}

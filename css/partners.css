@@ -1,0 +1,71 @@
+/* Styles for the partners page */
+
+.partners-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.partners-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 2.5rem;
+}
+
+/* Cards in a responsive grid: as many columns as fit, each at least 280px wide */
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    border: 1px solid #d0d7e2;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.partner-card h2 {
+    margin: 0.3rem 0;
+}
+
+.partner-type {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #1f3a5f;
+}
+
+.partner-origin {
+    margin: 0 0 0.8rem;
+    font-size: 0.9rem;
+    color: #666666;
+}
+
+/* Pushes the link to the bottom so all cards line up */
+.partner-card a {
+    margin-top: auto;
+    font-weight: bold;
+}
+
+.partners-cta {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.partners-button {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 6px;
+    background: #1f3a5f;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.partners-button:hover {
+    background: #2c5282;
+}
