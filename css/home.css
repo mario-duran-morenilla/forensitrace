@@ -1,0 +1,62 @@
+/* Hero */
+.hero-section {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 3rem;
+  align-items: center;
+}
+.hero-eyebrow {
+  display: table;
+  margin: 0 0 1.25rem;
+  padding: 0.2rem 0.7rem;
+  background: var(--yellow);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.hero-subtitle { font-size: 1.2rem; color: var(--ink); }
+.hero-description { color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.hero-media { position: relative; padding: 14px; }
+.hero-media::before, .hero-media::after {
+  content: "";
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border: 5px solid var(--ink);
+}
+.hero-media::before { top: 0; left: 0; border-right: 0; border-bottom: 0; }
+.hero-media::after { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.hero-media img { display: block; width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; }
+
+/* Headings */
+.features-section > h2, .highlights-block > h2, .team-preview-block > h2 { padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+.section-intro, .highlights-block > p, .team-preview-block > p { max-width: 62ch; margin: 0 0 2rem; color: var(--muted); }
+
+/* Features */
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2rem; }
+.feature-card { display: flex; flex-direction: column; align-items: flex-start; }
+.feature-card img { width: 60px; height: 60px; margin-bottom: 1.1rem; object-fit: contain; mix-blend-mode: multiply; }
+.feature-card a { margin-top: auto; font-weight: 600; }
+
+/* Highlights */
+.highlight-media { margin-bottom: 1.25rem; }
+.highlight-media img { display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius); }
+.section-links { display: flex; flex-wrap: wrap; gap: 2rem; }
+.section-links a { font-weight: 600; }
+
+/* Team */
+.team-preview-block { margin-top: 5rem; }
+.team-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
+.team-card img { display: block; width: 100%; aspect-ratio: 4 / 5; margin-bottom: 0.8rem; object-fit: cover; border-radius: var(--radius); }
+.team-card h3 { margin-bottom: 0.25rem; font-size: 1rem; }
+.member-role-label { margin: 0; color: var(--muted); font-size: 0.88rem; }
+.team-card a { font-size: 0.9rem; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .team-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .hero-section { grid-template-columns: 1fr; gap: 2rem; }
+}

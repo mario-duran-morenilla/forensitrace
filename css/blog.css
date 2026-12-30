@@ -82,3 +82,17 @@
 html {
     scroll-behavior: smooth;
 }
+
+/* Filters */
+.blog-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 1.75rem; }
+.blog-filters button {
+  padding: 0.45rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.blog-filters button:hover, .blog-filters button:focus { background: var(--ink); color: var(--white); }
